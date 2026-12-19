@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Girly</title>
+    <!-- font awesome cdn link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <!-- swiper cdn link -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightgallery-js/1.4.0/css/lightgallery.min.css">
+    <!-- custom css file link -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- header section -->
+    <header class="header">
+        <a href="#home" class="logo"><img src="images/logo.png" alt="logo"></a>
+
+        <form action="" class="search-form">
+            <input type="search" name="" placeholder="search here..." id="search-box">
+            <label for="search-box" class="fas fa-search"></label>
+        </form>
+
+        <div class="icons">
+            <div id="menu-btn" class="fas fa-bars"></div>
+            <div id="search-btn" class="fas fa-search"></div>
+            <a href="#" class="fas fa-heart"></a>
+            <a href="#" class="fas fa-shopping-cart"></a>
+        </div>
+    </header>
+
+    <!-- navbar section -->
+    <nav class="navbar">
+        <div id="close-navbar" class="fas fa-times"></div>
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#team">Team</a>
+        <a href="#arrivals">Arrivals</a>
+        <a href="#blogs">Blogs</a>
+    </nav>
+
+    <!-- home section -->
+    <section class="home" id="home">
+        <div class="slide active">
+            <div class="content">
+                <img src="images/content-img-1.png" alt="">
+                <span>new arrivals 2022</span>
+                <h3>cosmetics</h3>
+                <a href="#" class="btn">Read more</a>
+                <div class="controls">
+                    <div class="fas fa-angle-left" onclick="prev()"></div>
+                    <div class="fas fa-angle-right" onclick="next()"></div>
+                </div>
+            </div>
+            <div class="image">
+                <img src="images/home-img-1.png" alt="">
+            </div>
+        </div>
+
+        <div class="slide">
+            <div class="content">
+                <img src="images/content-img-2.png" alt="">
+                <span>new arrivals 2022</span>
+                <h3>accessories</h3>
+                <a href="#" class="btn">Read more</a>
+                <div class="controls">
+                    <div class="fas fa-angle-left" onclick="prev()"></div>
+                    <div class="fas fa-angle-right" onclick="next()"></div>
+                </div>
+            </div>
+            <div class="image">
+                <img src="images/home-img-2.png" alt="">
+            </div>
+        </div>
+
+        <div class="slide">
+            <div class="content">
+                <img src="images/content-img-3.png" alt="">
+                <span>new collections</span>
+                <h3>skin care</h3>
+                <a href="#" class="btn">Read more</a>
+                <div class="controls">
+                    <div class="fas fa-angle-left" onclick="prev()"></div>
+                    <div class="fas fa-angle-right" onclick="next()"></div>
+                </div>
+            </div>
+            <div class="image">
+                <img src="images/home-img-3.png" alt="">
+            </div>
+        </div>
+
+    </section>
+
+    <!-- category section -->
+    <section class="category">
+
+        <a href="#" class="box">
+            <img src="images/category-1.png" alt="">
+            <p>Cosmectics</p>
+        </a>
+
+        <a href="#" class="box">
+            <img src="images/category-2.png" alt="">
+            <p>Makeup</p>
+        </a>
+
+        <a href="#" class="box">
+            <img src="images/category-3.png" alt="">
+            <p>Powder</p>
+        </a>
+
+        <a href="#" class="box">
+            <img src="images/category-4.png" alt="">
+            <p>Lotions</p>
+        </a>
+
+        <a href="#" class="box">
+            <img src="images/category-5.png" alt="">
+            <p>Lipstick</p>
+        </a>
+
+        <a href="#" class="box">
+            <img src="images/category-6.png" alt="">
+            <p>Mascara</p>
+        </a>
+    </section>
+
+    <!-- about section -->
+    <section class="about" id="about">
+        <div class="content">
+            <span>Why choose us &nbsp;?</span>
+            <h3>Makeup makes difference</h3>
+            <p>Every face tells a unique story. With delicate colors, beautiful textures, and expert techniques, makeup becomes an art that celebrates your individuality, enhances your radiance, and inspires everyday confidence.</p>
+            <a href="#" class="btn">Read more</a>
+        </div>
+    </section>
+
+
+    <!-- shop section -->
+    <section class="shop" id="shop">
+        <div class="heading">
+            <h1>Featured products</h1>
+            <p>Explore our favorite beauty treasures, where luxurious textures and delicate fragrances inspire your everyday rituals.</p>
+        </div>
+
+        <div class="swiper products-slider">
+
+            <div class="swiper-wrapper">
+
+                <div class="swiper-slide slide">
+                    <div class="image">
+                        <span class="discount">-25%</span>
+                        <img src="images/product-1.jpg" alt="product">
+                        <div class="icons">
+                            <a href="#" class="fas fa-shopping-cart"></a>
+                            <a href="#" class="fas fa-heart"></a>
+                            <a href="#" class="fas fa-share"></a>
+                        </div>
+                    </div>
+                    <div class="content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p>Beauty products</p>
+                        <div class="price">$49.99 <span>$79.99</span></div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <div class="image">
+                        <span class="discount">-25%</span>
+                        <img src="images/product-2.jpg" alt="product">
+                        <div class="icons">
+                            <a href="#" class="fas fa-shopping-cart"></a>
+                            <a href="#" class="fas fa-heart"></a>
+                            <a href="#" class="fas fa-share"></a>
+                        </div>
+                    </div>
+                    <div class="content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p>Beauty products</p>
+                        <div class="price">$49.99 <span>$79.99</span></div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <div class="image">
+                        <span class="discount">-25%</span>
+                        <img src="images/product-3.jpg" alt="product">
+                        <div class="icons">
+                            <a href="#" class="fas fa-shopping-cart"></a>
+                            <a href="#" class="fas fa-heart"></a>
+                            <a href="#" class="fas fa-share"></a>
+                        </div>
+                    </div>
+                    <div class="content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p>Beauty products</p>
+                        <div class="price">$49.99 <span>$79.99</span></div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <div class="image">
+                        <span class="discount">-25%</span>
+                        <img src="images/product-4.jpg" alt="product">
+                        <div class="icons">
+                            <a href="#" class="fas fa-shopping-cart"></a>
+                            <a href="#" class="fas fa-heart"></a>
+                            <a href="#" class="fas fa-share"></a>
+                        </div>
+                    </div>
+                    <div class="content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p>Beauty products</p>
+                        <div class="price">$49.99 <span>$79.99</span></div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <div class="image">
+                        <span class="discount">-25%</span>
+                        <img src="images/product-5.jpg" alt="product">
+                        <div class="icons">
+                            <a href="#" class="fas fa-shopping-cart"></a>
+                            <a href="#" class="fas fa-heart"></a>
+                            <a href="#" class="fas fa-share"></a>
+                        </div>
+                    </div>
+                    <div class="content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p>Beauty products</p>
+                        <div class="price">$49.99 <span>$79.99</span></div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <div class="image">
+                        <span class="discount">-25%</span>
+                        <img src="images/product-6.jpg" alt="product">
+                        <div class="icons">
+                            <a href="#" class="fas fa-shopping-cart"></a>
+                            <a href="#" class="fas fa-heart"></a>
+                            <a href="#" class="fas fa-share"></a>
+                        </div>
+                    </div>
+                    <div class="content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p>Beauty products</p>
+                        <div class="price">$49.99 <span>$79.99</span></div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <div class="image">
+                        <span class="discount">-25%</span>
+                        <img src="images/product-7.jpg" alt="product">
+                        <div class="icons">
+                            <a href="#" class="fas fa-shopping-cart"></a>
+                            <a href="#" class="fas fa-heart"></a>
+                            <a href="#" class="fas fa-share"></a>
+                        </div>
+                    </div>
+                    <div class="content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p>Beauty products</p>
+                        <div class="price">$49.99 <span>$79.99</span></div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <div class="image">
+                        <span class="discount">-25%</span>
+                        <img src="images/product-8.jpg" alt="product">
+                        <div class="icons">
+                            <a href="#" class="fas fa-shopping-cart"></a>
+                            <a href="#" class="fas fa-heart"></a>
+                            <a href="#" class="fas fa-share"></a>
+                        </div>
+                    </div>
+                    <div class="content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p>Beauty products</p>
+                        <div class="price">$49.99 <span>$79.99</span></div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+
+        </div>
+    </section>
+
+
+    <!-- gallery section -->
+    <section class="gallery" id="gallery">
+        <div class="heading">
+            <h1>Our gallery</h1>
+            <p>From subtle elegance to vibrant colors, flawless makeup transforms every face into a unique masterpiece.</p>
+        </div>
+
+        <div class="lightbox">
+            <a href="images/gall-1.jpg"><img src="images/gall-1.jpg" alt=""></a>
+            <a href="images/gall-2.jpg"><img src="images/gall-2.jpg" alt=""></a>
+            <a href="images/gall-3.jpg"><img src="images/gall-3.jpg" alt=""></a>
+            <a href="images/gall-4.jpg"><img src="images/gall-4.jpg" alt=""></a>
+            <a href="images/gall-5.jpg"><img src="images/gall-5.jpg" alt=""></a>
+            <a href="images/gall-6.jpg"><img src="images/gall-6.jpg" alt=""></a>
+        </div>
+    </section>
+
+
+    <!-- team section -->
+    <section class="team" id="team">
+        <div class="heading">
+            <h1>Our team</h1>
+            <p>Our expert facialists deliver personalized skincare treatments to reveal your skin’s natural, healthy
+                glow daily.</p>
+        </div>
+
+        <div class="box-container">
+
+            <div class="box">
+                <div class="image">
+                    <img src="images/team-1.png" alt="team">
+                    <div class="share">
+                        <a href="#" class="fab fa-facebook-f"></a>
+                        <a href="#" class="fab fa-twitter"></a>
+                        <a href="#" class="fab fa-instagram"></a>
+                        <a href="#" class="fab fa-linkedin"></a>
+                    </div>
+                </div>
+                <div class="content">
+                    <h3>Sana Shaikh</h3>
+                    <p>Make-up artist</p>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="image">
+                    <img src="images/team-2.png" alt="team">
+                    <div class="share">
+                        <a href="#" class="fab fa-facebook-f"></a>
+                        <a href="#" class="fab fa-twitter"></a>
+                        <a href="#" class="fab fa-instagram"></a>
+                        <a href="#" class="fab fa-linkedin"></a>
+                    </div>
+                </div>
+                <div class="content">
+                    <h3>Chloe Kensington</h3>
+                    <p>Esthetician</p>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="image">
+                    <img src="images/team-3.png" alt="team">
+                    <div class="share">
+                        <a href="#" class="fab fa-facebook-f"></a>
+                        <a href="#" class="fab fa-twitter"></a>
+                        <a href="#" class="fab fa-instagram"></a>
+                        <a href="#" class="fab fa-linkedin"></a>
+                    </div>
+                </div>
+                <div class="content">
+                    <h3>Madison Vance</h3>
+                    <p>Hairstylist</p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- arrivals section -->
+    <section class="arrivals" id="arrivals">
+        <div class="heading">
+            <h1>New arrivals</h1>
+            <p>Discover our newly arrived beauty care essentials, carefully curated to nourish and rejuvenate your skin.
+            </p>
+        </div>
+
+        <div class="swiper arrivals-slider">
+
+            <div class="swiper-wrapper">
+
+                <div class="swiper-slide slide">
+                    <div class="image">
+                        <img src="images/arrival-1.jpg" alt="New arrival">
+                    </div>
+                    <div class="content">
+                        <p>Lip Gloss</p>
+                        <div class="price">$9.12 <span>$9.60</span></div>
+                        <a href="#" class="btn">Add to cart</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <div class="image">
+                        <img src="images/arrival-2.jpg" alt="New arrival">
+                    </div>
+                    <div class="content">
+                        <p>Mascara Brush</p>
+                        <div class="price">$12.70 <span>$14.90</span></div>
+                        <a href="#" class="btn">Add to cart</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <div class="image">
+                        <img src="images/arrival-3.jpg" alt="New arrival">
+                    </div>
+                    <div class="content">
+                        <p>Cosmetic jars</p>
+                        <div class="price">$24.99 <span>$29.99</span></div>
+                        <a href="#" class="btn">Add to cart</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <div class="image">
+                        <img src="images/arrival-4.jpg" alt="New arrival">
+                    </div>
+                    <div class="content">
+                        <p>Lipstick</p>
+                        <div class="price">$6.07 <span>$7.99</span></div>
+                        <a href="#" class="btn">Add to cart</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <div class="image">
+                        <img src="images/arrival-5.jpg" alt="New arrival">
+                    </div>
+                    <div class="content">
+                        <p>Shea lotion</p>
+                        <div class="price">$15.50 <span>$22.95</span></div>
+                        <a href="#" class="btn">Add to cart</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <div class="image">
+                        <img src="images/arrival-6.jpg" alt="New arrival">
+                    </div>
+                    <div class="content">
+                        <p>Makeup Brush</p>
+                        <div class="price">$17.99 <span>$23.99</span></div>
+                        <a href="#" class="btn">Add to cart</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <div class="image">
+                        <img src="images/arrival-7.jpg" alt="New arrival">
+                    </div>
+                    <div class="content">
+                        <p>Cosmetic balms</p>
+                        <div class="price">$11.25 <span>$16.15</span></div>
+                        <a href="#" class="btn">Add to cart</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <div class="image">
+                        <img src="images/arrival-8.jpg" alt="New arrival">
+                    </div>
+                    <div class="content">
+                        <p>Blush Brush</p>
+                        <div class="price">$15.75 <span>$19.99</span></div>
+                        <a href="#" class="btn">Add to cart</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+
+        </div>
+    </section>
+
+
+    <!-- reviews section -->
+    <section class="reviews">
+        <div class="heading">
+            <h1>Testimonials</h1>
+            <p>Take a look at customer feedback—it is, on the whole, extremely positive; customers consistently
+                highlight the high quality and reliability of the service.</p>
+        </div>
+
+
+        <div class="swiper reviews-slider">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide slide">
+                    <div class="user">
+                        <img src="images/pic-1.png" alt="Pic">
+                        <div class="info">
+                            <h3>Liam Parker</h3>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i> - 4.9/5
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text">Finding the perfect skincare gift set on Girly was effortless. Their helpful product
+                        recommendations made my choice easy, and the express shipping ensured everything arrived right
+                        before the birthday.</p>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <div class="user">
+                        <img src="images/pic-2.png" alt="Pic">
+                        <div class="info">
+                            <h3>Emily Carter</h3>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i> - 5/5
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text">Ordering new outfits from Girly is always a pure delight. Their online sizing guide
+                        is remarkably accurate, and every single piece arrived quickly, neatly folded, and looking truly
+                        fabulous.</p>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <div class="user">
+                        <img src="images/pic-3.png" alt="Pic">
+                        <div class="info">
+                            <h3>Ethan Walker</h3>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i> - 5/5
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text">I ordered several grooming and body care essentials from Girly last week. The
+                        website is super intuitive, prices are very fair, and the protective packaging kept every bottle
+                        intact.</p>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <div class="user">
+                        <img src="images/pic-4.png" alt="Pic">
+                        <div class="info">
+                            <h3>Madison Brooks</h3>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i> - 4.9/5
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text">I completely fell in love with Girly's natural body care selection. Their skincare
+                        advice helped me build a wonderful daily routine, and my package arrived safely within two days.
+                    </p>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <div class="user">
+                        <img src="images/pic-5.png" alt="Pic">
+                        <div class="info">
+                            <h3>Noah Mitchell</h3>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i> - 4.9/5
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text">Girly exceeded all my expectations when shopping for stylish wardrobe gifts. Their
+                        team answered my sizing questions within minutes, and the fast delivery tracking kept me
+                        informed at every step.</p>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <div class="user">
+                        <img src="images/pic-6.png" alt="Pic">
+                        <div class="info">
+                            <h3>Chloe Bennett</h3>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i> - 5/5
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text">Girly offers the absolute best beauty and fashion experience online. From trendy
+                        seasonal accessories to soothing body lotions, their curated catalog and attentive customer
+                        support never fail to impress.</p>
+                </div>
+
+            </div>
+
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+
+        </div>
+    </section>
+
+
+    <!-- service section -->
+    <section class="service">
+        <div class="box">
+            <img src="images/service-1.png" alt="service">
+            <h3>Free shipping</h3>
+            <p>Enjoy complimentary shipping on your beauty essentials, delivered with care and convenience.</p>
+        </div>
+
+        <div class="box">
+            <img src="images/service-2.png" alt="service">
+            <h3>Secure payment</h3>
+            <p>Shop with confidence thanks to secure transactions protecting your personal payment information.</p>
+        </div>
+
+        <div class="box">
+            <img src="images/service-3.png" alt="service">
+            <h3>24/24 7/7 support</h3>
+            <p>Our dedicated support team is always available to assist your beauty journey.</p>
+        </div>
+    </section>
+
+
+    <!-- blogs section -->
+    <section class="blogs" id="blogs">
+        <div class="heading">
+            <h1>Our daily blogs</h1>
+            <p>Explore inspiring beauty stories featuring creative makeup techniques, timeless elegance, and everyday moments of confidence.</p>
+        </div>
+
+        <div class="swiper blogs-slider">
+
+            <div class="swiper-wrapper">
+
+                <div class="swiper-slide slide">
+                    <div class="image">
+                        <img src="images/img-1.jpg" alt="Blogs">
+                        <div class="icons">
+                            <a href="#"><i class="fas fa-user"></i> by admin</a>
+                            <a href="#"><i class="fas fa-clock"></i> 21st may, 2021 </a>
+                        </div>
+                    </div>
+                    <div class="content">
+                        <h3>The Art of Color</h3>
+                        <p>Discover how vibrant eyeshadow creates expressive looks with elegance.</p>
+                        <a href="#" class="btn">Read more</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <div class="image">
+                        <img src="images/img-2.jpg" alt="Blogs">
+                        <div class="icons">
+                            <a href="#"><i class="fas fa-user"></i> by admin</a>
+                            <a href="#"><i class="fas fa-clock"></i> 21st may, 2021 </a>
+                        </div>
+                    </div>
+                    <div class="content">
+                        <h3>A Flawless Finish</h3>
+                        <p>Learn simple techniques for radiant skin and beautifully balanced makeup.</p>
+                        <a href="#" class="btn">Read more</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <div class="image">
+                        <img src="images/img-3.jpg" alt="Blogs">
+                        <div class="icons">
+                            <a href="#"><i class="fas fa-user"></i> by admin</a>
+                            <a href="#"><i class="fas fa-clock"></i> 21st may, 2021 </a>
+                        </div>
+                    </div>
+                    <div class="content">
+                        <h3>The Beauty of Bronze</h3>
+                        <p>Warm tones and luminous highlights create an effortlessly captivating glow.</p>
+                        <a href="#" class="btn">Read more</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <div class="image">
+                        <img src="images/img-4.jpg" alt="Blogs">
+                        <div class="icons">
+                            <a href="#"><i class="fas fa-user"></i> by admin</a>
+                            <a href="#"><i class="fas fa-clock"></i> 21st may, 2021 </a>
+                        </div>
+                    </div>
+                    <div class="content">
+                        <h3>Timeless Glamour</h3>
+                        <p>Soft feathers, dramatic lashes, and rosy lips define timeless sophistication.?</p>
+                        <a href="#" class="btn">Read more</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <div class="image">
+                        <img src="images/img-5.jpg" alt="Blogs">
+                        <div class="icons">
+                            <a href="#"><i class="fas fa-user"></i> by admin</a>
+                            <a href="#"><i class="fas fa-clock"></i> 21st may, 2021 </a>
+                        </div>
+                    </div>
+                    <div class="content">
+                        <h3>Your Signature Lipstick</h3>
+                        <p>Find the perfect lipstick shade to express your unique personality.</p>
+                        <a href="#" class="btn">Read more</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <div class="image">
+                        <img src="images/img-6.jpg" alt="Blogs">
+                        <div class="icons">
+                            <a href="#"><i class="fas fa-user"></i> by admin</a>
+                            <a href="#"><i class="fas fa-clock"></i> 21st may, 2021 </a>
+                        </div>
+                    </div>
+                    <div class="content">
+                        <h3>Mastering the Details</h3>
+                        <p>Explore precise brushwork and delicate colors for beautifully defined eyes.</p>
+                        <a href="#" class="btn">Read more</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+
+        </div>
+
+    </section>
+
+
+    <!-- footer section -->
+    <section class="footer">
+        <div class="box-container">
+            <div class="box">
+                <h3>Quick links</h3>
+                <a class="link" href="#home"><i class="fas fa-angle-right"></i>Home</a>
+                <a class="link" href="#shop"><i class="fas fa-angle-right"></i>Shop</a>
+                <a class="link" href="#gallery"><i class="fas fa-angle-right"></i>Gallery</a>
+                <a class="link" href="#team"><i class="fas fa-angle-right"></i>Team</a>
+                <a class="link" href="#arrivals"><i class="fas fa-angle-right"></i>Arrivals</a>
+                <a class="link" href="#blogs"><i class="fas fa-angle-right"></i>Blogs</a>
+            </div>
+
+            <div class="box">
+                <h3>Extra links</h3>
+                <a class="link" href="#home"><i class="fas fa-angle-right"></i>My order</a>
+                <a class="link" href="#shop"><i class="fas fa-angle-right"></i>My favorite</a>
+                <a class="link" href="#gallery"><i class="fas fa-angle-right"></i>My wishlist</a>
+                <a class="link" href="#team"><i class="fas fa-angle-right"></i>Private Policy</a>
+                <a class="link" href="#arrivals"><i class="fas fa-angle-right"></i>Terms of use</a>
+            </div>
+
+            <div class="box">
+                <h3>Contact info</h3>
+                <a href="#" class="link"><i class="fas fa-phone"></i> +123-456-7890</a>
+                <a href="#" class="link"><i class="fas fa-phone"></i> +111-222-3333</a>
+                <a href="#" class="link"><i class="fas fa-envelope"></i> shaikhana@gmail.com</a>
+                <a href="#" class="link"><i class="fas fa-map"></i> mumbai, india - 400104</a>
+
+                <div class="share">
+                    <a href="#" class="fab fa-facebook-f"></a>
+                    <a href="#" class="fab fa-twitter"></a>
+                    <a href="#" class="fab fa-instagram"></a>
+                    <a href="#" class="fab fa-linkedin"></a>
+                </div>
+            </div>
+
+            <div class="box">
+                <h3>Newsletter</h3>
+                <p>Subscribe for latest updates</p>
+                <form action="">
+                    <input type="email" placeholder="Enter your email" class="email">
+                    <input type="submit" value="Subscribe" class="btn">
+                </form>
+            </div>
+
+        </div>
+
+        <div class="credit">Created by <span>Mr. Web Designer</span> | All Rights Reserved.</div>
+    </section>
+
+
+
+    <!-- Footer de remerciements au concepteur et Copilote pour ses commentaires en anglais -->
+    <div id="thank-you-footer">
+        🪶Remerciements à Mr. Web Designer, le concepteur de ce tutoriel <strong> <em> exceptionnel </em></strong>  à consulter sur YouTube
+        <a href="https://www.youtube.com/watch?v=_7yphuTABww" target="_blank">ici</a>. <br> Remerciements à Copilote pour les commentaires rédigés en anglais. — Chris Blues —
+    </div>
+
+
+
+    <!-- lightbox js file link -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightgallery-js/1.4.0/js/lightgallery.min.js"></script>
+    <!-- swiper js file link -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <!-- custom js file link -->
+    <script src="./js/script.js"></script>
+</body>
+
+</html>

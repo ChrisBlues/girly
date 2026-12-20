@@ -474,16 +474,15 @@ section {
 
 /* À placer dans votre fichier CSS après l'importation du CSS de Swiper */
 .swiper {
-  /* Changer la couleur des flèches */
+  /* Changer la couleur des flèches (ici en rose) */
   --swiper-navigation-color: var(--pink); 
   
   /* Changer la taille des flèches (défaut : 44px) */
   --swiper-navigation-size: 20px; 
   
   /* Écarter ou rapprocher les flèches des bords (défaut : 10px) */
-  --swiper-navigation-sides-offset: 10px; 
+  --swiper-navigation-sides-offset: 20px; 
 }
-
 
 /* #GALLERY */
 .gallery {
